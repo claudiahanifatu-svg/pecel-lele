@@ -1,28 +1,21 @@
-import subprocess
-
-
-def bersihkan_layar() -> None:
-    subprocess.run("clear")
-
-
-def input_angka(pesan: str) -> int:
+def submenu(judul: str, daftar_menu: dict) -> None:
     while True:
-        try:
-            return int(input(pesan))
-        except ValueError:
-            print("Input tidak valid! Harap masukkan angka.")
+        print(f"\n{judul}")
+        print("=" * 40)
 
+        for nomor, (nama, fungsi) in daftar_menu.items():
+            print(f"{nomor}. {nama}")
 
-def input_ya_tidak(pesan: str) -> bool:
-    while True:
-        jawaban: str = input(pesan).strip().lower()
+        print("0. Kembali")
 
-        if jawaban == "y":
-            return True
-        elif jawaban == "n":
-            return False
+        pilihan = input("Pilih menu: ").strip()
+
+        if pilihan == "0":
+            return
+
+        elif pilihan in daftar_menu:
+            nama, fungsi = daftar_menu[pilihan]
+            fungsi()
+
         else:
-            print(
-                "Input tidak valid! Harap ketik 'y' "
-                "untuk Ya atau 'n' untuk Tidak."
-            )
+            print("Pilihan tidak valid!")
