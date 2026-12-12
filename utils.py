@@ -1,3 +1,8 @@
+import os
+
+def bersihkan_layar() -> None:
+    os.system("cls" if os.name == "nt" else "clear")
+
 def submenu(judul: str, daftar_menu: dict) -> None:
     while True:
         print(f"\n{judul}")
