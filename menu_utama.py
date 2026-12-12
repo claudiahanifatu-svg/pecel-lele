@@ -6,6 +6,8 @@ from role.view import menu_role
 from metode_pembayaran. view import menu_metode_pembayaran
 from hidangan.view import menu_hidangan
 from kategori_persentase.view import tampilkan_menu as menu_kategori_persentase
+from user.view import tampilkan_menu_user
+from persentase_penyajian.view import tampilkan_menu_persentase
 
 
 def tampilkan_menu_utama() -> None:
@@ -20,6 +22,8 @@ def tampilkan_menu_utama() -> None:
         print("5. Kategori Metode Pembayaran")
         print("6. Kategori Hidangan")
         print("7. kategori persentase")
+        print("8. User")
+        print("9. Persentase Penyajian")
         print("0. Keluar Program")
 
         pilihan = input_angka("Pilih menu: ")
@@ -39,6 +43,10 @@ def tampilkan_menu_utama() -> None:
             menu_hidangan()
         elif pilihan == 7:
             menu_kategori_persentase()
+        elif pilihan == 8:
+            tampilkan_menu_user()
+        elif pilihan == 9:
+            tampilkan_menu_persentase()
         elif pilihan == 0:
             print("Terima kasih!")
             print("Program selesai.")

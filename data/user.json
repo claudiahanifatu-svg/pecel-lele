@@ -1,0 +1,22 @@
+{
+    "1": {
+        "nama": "Slamet Riyadi",
+        "username": "slamet",
+        "role": "Pemilik"
+    },
+    "2": {
+        "nama": "Rina Wulandari",
+        "username": "rina_kasir",
+        "role": "Kasir"
+    },
+    "3": {
+        "nama": "Agus Prasetyo",
+        "username": "agus_kasir",
+        "role": "Kasir"
+    },
+    "4": {
+        "nama": "Dewi Lestari",
+        "username": "dewi_pelayan",
+        "role": "Pelayan"
+    }
+}
