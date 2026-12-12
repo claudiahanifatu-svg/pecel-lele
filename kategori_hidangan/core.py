@@ -57,7 +57,7 @@ def cari_kategori_nama(
     hasil = {
         id_kategori: rincian
         for id_kategori, rincian in daftar_kategori.items()
-        if nama in rincian["nama_kategori"].lower()
+        if nama in rincian["tambah_kategori"].lower()
     }
 
     if not hasil:

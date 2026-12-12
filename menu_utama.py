@@ -3,6 +3,7 @@ from kategori_hidangan.view import tampilkan_menu_kategori
 from kategori_perhitungan.view import menu_kategori_perhitungan
 from kategori_penyajian.view import menu_kategori_penyajian
 from role.view import menu_role
+from metode_pembayaran. view import menu_metode_pembayaran
 
 
 def tampilkan_menu_utama() -> None:
