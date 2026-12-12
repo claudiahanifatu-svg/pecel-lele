@@ -2,6 +2,7 @@ from kategori_hidangan._init_ import bersihkan_layar, input_angka
 from kategori_hidangan.view import tampilkan_menu_kategori
 from kategori_perhitungan.view import menu_kategori_perhitungan
 from kategori_penyajian.view import menu_kategori_penyajian
+from role.view import menu_role
 
 
 def tampilkan_menu_utama() -> None:
@@ -12,6 +13,7 @@ def tampilkan_menu_utama() -> None:
         print("1. Kategori Hidangan")
         print("2. Kategori Perhitungan")
         print("3. Kategori Penyajian")
+        print("4. Kategori Role")
         print("0. Keluar Program")
 
         pilihan = input_angka("Pilih menu: ")
@@ -23,6 +25,8 @@ def tampilkan_menu_utama() -> None:
             menu_kategori_perhitungan()
         elif pilihan == 3:
             menu_kategori_penyajian()
+        elif pilihan == 4:
+            menu_role()
         elif pilihan == 0:
             print("Terima kasih!")
             print("Program selesai.")
